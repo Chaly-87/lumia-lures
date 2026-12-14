@@ -1,0 +1,6 @@
+[
+  { "name": "1-line-fish.jpg", "query": "?shot=fight" },
+  { "name": "2-catch.jpg", "query": "?shot=catch" },
+  { "name": "3-day-log-shop.jpg", "query": "?shot=log" },
+  { "name": "4-title.jpg", "query": "?shot=title" }
+]
